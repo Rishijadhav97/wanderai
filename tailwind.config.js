@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "error-container": "#93000a",
+        "primary-container": "#f4c430",
+        "surface": "#0b102f",
+        "inverse-surface": "#dfe0ff",
+        "on-surface-variant": "#d1c5ad",
+        "secondary-container": "#3f476d",
+        "on-background": "#dfe0ff",
+        "tertiary-container": "#58d9ff",
+        "surface-container": "#181d3c",
+        "on-secondary-fixed": "#10193c",
+        "error": "#ffb4ab",
+        "primary-fixed": "#ffdf90",
+        "on-primary-fixed-variant": "#584400",
+        "primary": "#ffe3a1",
+        "on-tertiary-fixed": "#001f28",
+        "surface-bright": "#323757",
+        "secondary-fixed-dim": "#bdc4f1",
+        "inverse-primary": "#755b00",
+        "on-tertiary-container": "#005d72",
+        "on-tertiary": "#003543",
+        "surface-container-highest": "#2e3253",
+        "secondary": "#bdc4f1",
+        "surface-container-high": "#232847",
+        "tertiary": "#bfedff",
+        "tertiary-fixed": "#b5ebff",
+        "surface-tint": "#f0c12c",
+        "primary-fixed-dim": "#f0c12c",
+        "on-tertiary-fixed-variant": "#004e60",
+        "surface-container-lowest": "#060b2a",
+        "tertiary-fixed-dim": "#54d5fb",
+        "on-error": "#690005",
+        "surface-variant": "#2e3253",
+        "on-error-container": "#ffdad6",
+        "background": "#0b102f",
+        "outline": "#9a907a",
+        "on-secondary": "#262e52",
+        "surface-container-low": "#141938",
+        "on-secondary-container": "#afb6e3",
+        "on-primary-container": "#695200",
+        "on-primary": "#3d2e00",
+        "outline-variant": "#4e4634",
+        "inverse-on-surface": "#292e4e",
+        "on-secondary-fixed-variant": "#3d456a",
+        "secondary-fixed": "#dde1ff",
+        "surface-dim": "#0b102f",
+        "on-surface": "#dfe0ff",
+        "on-primary-fixed": "#241a00"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "fontFamily": {
+        "headline": ["Plus Jakarta Sans"],
+        "body": ["Manrope"],
+        "label": ["Manrope"]
+      }
+    },
+  },
+  plugins: [],
+}
